@@ -1,7 +1,11 @@
-欢迎来到《荒野大镖客2：救赎》线上模式（Red Dead Online）收藏家 wiki！
+### _欢迎来到非官方的 Red Dead 在线模式收藏家地图和官方用户指南！_
+_作者：Rakmarok，更新者：Senexis （2020.01.06） 和 Michal__d （2020.09.12）_<br>
+_中文简体翻译：Violet_Ice紫冰（2025.11.02）_
 
-您可以在（电脑网页端）右侧侧边栏的『Pages』中找到所有当前翻译的 wiki。
+本指南将帮助您了解 **何时何地** 可以找到 **何物**，以及对地图所有功能的基本了解。
 
-如果您精通一种尚未翻译的语言，请随时使用英文指南作为模板并做出贡献！有关翻译和 wiki 的任何问题，请在 Discord @Rakmarok#2883 上与我联系。
+地图链接：https://jeanropke.github.io/RDR2CollectorsMap/
+<br>
+中国镜像站：https://map.doubi.run/
 
-在这里加入我们的开发者/合作者 Discord：https://discord.gg/cpksVA5
+***
